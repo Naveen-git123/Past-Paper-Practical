@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+}
+
+.container{
+    position: absolute;
+    width: 800px;
+    margin: 20px auto;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    position: relative;
+    width: 230px;
+    height: 440px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.details {
+    position: absolute;
+    bottom: 5px;
+    width: 90%;
+}
+
+.pdesc {
+    display: flex;
+    margin-top: 8px;
+    font-size: 15px;
+    line-height: 10px;
+}
+
+.pname {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 16px;
+}
+
+.card button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #FCB800;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background: #e6a600;
+}
+

@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+h1{
+    font-size: 42px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+i {
+    font-size: 42px;
+}
+
+.menu {
+    display: flex;
+    width: 100%;
+    height: 30px;
+    background: #FCB800;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    line-height: 30px;
+}
+
+a:hover {
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
